@@ -1,0 +1,21 @@
+{
+  "US": {
+    "SC": [
+      "Topo_Hmean", "Topo_P25", "Topo_P50", "Topo_Int_Mean",
+      "Topo_Rugosity", "VCI_Entropy", "Topo_LPI", "Topo_CV_VAP",
+      "Topo_S", "Topo_Chi", "Topo_TP", "Gap_Lambda", "Gap_R_Index"
+    ],
+    "SV_Physiology": ["CI_Mean", "PRI_Mean", "NDVI_Mean", "EVI_Mean"],
+    "SV_Condition": ["NDRE_Mean", "GRVI_Mean", "NDWI_Mean", "Spectral_SD_Mean"]
+  },
+  "CHINA": {
+    "SC": [
+      "Topo_Hmean", "Topo_P25", "Topo_P75", "Topo_Int_Mean",
+      "Topo_Rugosity", "VCI_Entropy", "Topo_LPI", "Topo_CV_VAP",
+      "Topo_S", "Topo_Chi", "Topo_TP", "Gap_Lambda", "Gap_R_Index"
+    ],
+    "SV_Physiology": ["CI_Mean", "PRI_Mean"],
+    "SV_Condition": ["GRVI_Mean", "REP_Mean"]
+  }
+}
+

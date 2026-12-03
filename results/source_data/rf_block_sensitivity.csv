@@ -1,0 +1,10 @@
+region,site_or_summary,block_size_m,combined_model_r2
+US,unweighted_site_mean,300,0.645
+US,unweighted_site_mean,600,0.629
+US,unweighted_site_mean,900,0.614
+CHINA,HEBEI,90,0.402
+CHINA,HEBEI,150,0.391
+CHINA,HEBEI,300,0.355
+CHINA,JIANGXI,90,0.283
+CHINA,JIANGXI,150,0.270
+CHINA,JIANGXI,300,0.274

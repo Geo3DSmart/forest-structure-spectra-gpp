@@ -1,0 +1,39 @@
+column,required_for,type,unit_or_encoding,description
+sample_id,all,string,unique identifier,Cell identifier
+site,all,string,uppercase site code,Study site
+gpp_value,all,float,g C m-2 yr-1,Annual satellite-derived GPP
+_x,spatial validation and SEM,float,m,Projected cell-center easting
+_y,spatial validation and SEM,float,m,Projected cell-center northing
+left,coordinate reconstruction,float,m,Projected cell left boundary
+bottom,coordinate reconstruction,float,m,Projected cell bottom boundary
+right,coordinate reconstruction,float,m,Projected cell right boundary
+top,coordinate reconstruction,float,m,Projected cell top boundary
+Research_ID,China coordinate reconstruction,integer,one-based row-major index,Sequential Chinese grid-cell identifier
+Topo_Hmean,RF and SEM,float,m,Mean canopy height
+Topo_P25,RF and SEM,float,m,25th height percentile
+Topo_P50,RF,float,m,Median height
+Topo_P75,RF and SEM,float,m,75th height percentile
+Topo_Int_Mean,RF and SEM,float,sensor units,Mean LiDAR return intensity
+Topo_Rugosity,RF and SEM,float,m,Canopy height rugosity
+VCI_Entropy,RF and SEM,float,unitless,Normalized vertical structural entropy
+Topo_LPI,RF and SEM,float,fraction,LiDAR penetration index
+Topo_CV_VAP,RF and SEM,float,unitless,Coefficient of variation of vertical occupancy
+Topo_V,RF,float,m3,Occupied canopy volume
+Topo_S,RF and SEM,float,m2,Canopy surface area
+Topo_Chi,SEM,float,unitless,Euler characteristic
+Topo_TP,RF and SEM,float,unitless,Topological density
+Topo_Cs,RF,float,unitless,Canopy shape complexity
+Gap_Lambda,RF and SEM,float,unitless,Gap-size distribution scaling exponent
+Gap_R_Index,RF and SEM,float,unitless,Clark-Evans gap spacing index
+CI_Mean,RF and SEM,float,unitless,Mean red-edge chlorophyll index
+PRI_Mean,RF and SEM,float,unitless,Mean photochemical reflectance index
+NDVI_Mean,RF and SEM,float,unitless,Mean normalized difference vegetation index
+CCI_Mean,RF,float,unitless,Mean chlorophyll carotenoid index
+EVI_Mean,RF and SEM,float,unitless,Mean enhanced vegetation index
+SIF_Mean,RF,float,proxy units,Mean SIF proxy
+NDRE_Mean,RF and SEM,float,unitless,Mean normalized difference red-edge index
+GRVI_Mean,RF and SEM,float,unitless,Mean green-red vegetation index
+REP_Mean,RF and SEM,float,nm,Mean red-edge position
+NDWI_Mean,RF and SEM,float,unitless,Mean green-NIR water index
+Spectral_SD_Mean,RF and SEM,float,reflectance units,Mean spectral standard deviation
+

@@ -1,0 +1,10 @@
+measurement_root: outputs/sem_measurement
+output_dir: outputs/sem_models
+spatial_error:
+  neighbors: 8
+  lambda_bound: 0.95
+  lambda_tolerance: 0.001
+  optimizer_iterations: 40
+  moran_permutations: 999
+  random_state: 42
+

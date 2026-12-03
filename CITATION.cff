@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article and this repository."
+title: "Forest structure-spectra-GPP analysis workflow"
+type: software
+version: 1.0.0
+date-released: 2026-10-16
+license: MIT
+repository-code: "https://github.com/Geo3DSmart/forest-structure-spectra-gpp"
+authors:
+  - family-names: "Xu"
+    given-names: "Zheng"
+    affiliation: "Key Laboratory of Regional Ecological Process and Environment Evolution, School of Geography and Information Engineering, China University of Geosciences, Wuhan, China"
+  - family-names: "Lei"
+    given-names: "Yuqi"
+    affiliation: "Key Laboratory of Regional Ecological Process and Environment Evolution, School of Geography and Information Engineering, China University of Geosciences, Wuhan, China"
+  - family-names: "Zheng"
+    given-names: "Guang"
+    affiliation: "International Institute for Earth System Science, Nanjing University, Nanjing, China"
+  - family-names: "Xiao"
+    given-names: "Wen"
+    affiliation: "China University of Geosciences, Wuhan, China; National Engineering Research Center of Geographic Information System, China University of Geosciences, Wuhan, China"
+    email: "wen.xiao@cug.edu.cn"
+  - family-names: "Wang"
+    given-names: "Lunche"
+    affiliation: "Key Laboratory of Regional Ecological Process and Environment Evolution, School of Geography and Information Engineering, China University of Geosciences, Wuhan, China"
+  - family-names: "Wang"
+    given-names: "Shaoqiang"
+    affiliation: "China University of Geosciences, Wuhan, China; Institute of Geographic Sciences and Natural Resources Research, Chinese Academy of Sciences, Beijing, China; University of Chinese Academy of Sciences, Beijing, China"
+preferred-citation:
+  type: article
+  title: "Disentangling the coupled explanatory roles of forest structural complexity and spectral variables in satellite-based GPP across forest sites"
+  journal: "International Journal of Applied Earth Observation and Geoinformation"
+  authors:
+    - family-names: "Xu"
+      given-names: "Zheng"
+    - family-names: "Lei"
+      given-names: "Yuqi"
+    - family-names: "Zheng"
+      given-names: "Guang"
+    - family-names: "Xiao"
+      given-names: "Wen"
+    - family-names: "Wang"
+      given-names: "Lunche"
+    - family-names: "Wang"
+      given-names: "Shaoqiang"
+  year: 2026

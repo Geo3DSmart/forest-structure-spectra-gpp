@@ -1,0 +1,31 @@
+inputs:
+  us_metrics_root: data/processed/us_metrics
+  us_sites: [ABBY, BONA, DEJU, JERC, RMNP, TALL]
+  china_root: data/processed/china
+  china_files:
+    HEBEI: hebei/final_complete_data_V3.xlsx
+    JIANGXI: jiangxi/final_complete_data_V4.xlsx
+  china_grid_widths:
+    HEBEI: 28
+    JIANGXI: 12
+  cell_size_m: 30
+
+fixed_selection: configs/sem_fixed_selection.json
+output_dir: outputs/sem_measurement
+selection:
+  max_missing_fraction: 0.10
+  min_variance: 1.0e-12
+  sc_correlation_threshold: 0.90
+  sv_correlation_threshold: 0.95
+  global_correlation_threshold: 0.999
+  min_sv_indicators: 2
+  outlier_iqr_multiplier: 2.0
+  absurd_abs: 1.0e12
+pca:
+  iterations: 1000
+  percentile: 95
+  strong_variance: 0.80
+  minimum_variance: 0.60
+  indicator_coverage: 0.40
+  random_state: 42
+

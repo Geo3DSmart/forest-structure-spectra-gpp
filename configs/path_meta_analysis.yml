@@ -1,0 +1,4 @@
+bootstrap_root: outputs/sem_bootstrap
+output_dir: outputs/path_meta_analysis
+alpha: 0.05
+

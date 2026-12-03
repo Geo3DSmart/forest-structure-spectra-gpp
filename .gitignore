@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local inputs and generated outputs
+data/raw/
+data/interim/
+data/processed/
+outputs/
+*.log
+
+# Large Earth-observation formats
+*.h5
+*.hdf5
+*.las
+*.laz
+*.tif
+*.tiff
+*.xlsx
+*.jsonl
+
+!data/examples/*.csv
+!data/schemas/*.csv
+!results/source_data/*.csv
+

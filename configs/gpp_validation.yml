@@ -1,0 +1,33 @@
+year: 2023
+window_size: 3
+raster_scale: 1.0
+tower_gpp_column: GPP_NT_VUT_REF
+output_dir: outputs/gpp_validation
+
+# Complete the public AmeriFlux file and raster paths before running.
+sites:
+  ABBY:
+    tower_yearly_csv: data/raw/ameriflux/ABBY_YEARLY.csv
+    bif_csv: data/raw/ameriflux/ABBY_BIF.csv
+    satellite_gpp_raster: data/raw/gpp/ABBY_GPP_2023.tif
+  BONA:
+    tower_yearly_csv: data/raw/ameriflux/BONA_YEARLY.csv
+    bif_csv: data/raw/ameriflux/BONA_BIF.csv
+    satellite_gpp_raster: data/raw/gpp/BONA_GPP_2023.tif
+  DEJU:
+    tower_yearly_csv: data/raw/ameriflux/DEJU_YEARLY.csv
+    bif_csv: data/raw/ameriflux/DEJU_BIF.csv
+    satellite_gpp_raster: data/raw/gpp/DEJU_GPP_2023.tif
+  JERC:
+    tower_yearly_csv: data/raw/ameriflux/JERC_YEARLY.csv
+    bif_csv: data/raw/ameriflux/JERC_BIF.csv
+    satellite_gpp_raster: data/raw/gpp/JERC_GPP_2023.tif
+  RMNP:
+    tower_yearly_csv: data/raw/ameriflux/RMNP_YEARLY.csv
+    bif_csv: data/raw/ameriflux/RMNP_BIF.csv
+    satellite_gpp_raster: data/raw/gpp/RMNP_GPP_2023.tif
+  TALL:
+    tower_yearly_csv: data/raw/ameriflux/TALL_YEARLY.csv
+    satellite_gpp_raster: data/raw/gpp/TALL_GPP_2023.tif
+    longitude: -87.393259
+    latitude: 32.95047

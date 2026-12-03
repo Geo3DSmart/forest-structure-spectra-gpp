@@ -1,0 +1,14 @@
+measurement_root: outputs/sem_measurement
+model_root: outputs/sem_models
+output_dir: outputs/sem_bootstrap
+models: [B, C]
+replicates: 1000
+grid_layouts: 10
+neighbors: 8
+random_state: 42
+block_size_m:
+  US: 600
+  CHINA:
+    HEBEI: 150
+    JIANGXI: 150
+

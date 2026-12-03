@@ -1,0 +1,1 @@
+"""Satellite GPP benchmark validation."""

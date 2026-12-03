@@ -1,0 +1,9 @@
+region,site,r2_combined,unique_sc,unique_sv,shared_sc_sv,effective_site
+CHINA,HEBEI,0.429,0.087,0.046,0.296,true
+CHINA,JIANGXI,0.263,0.086,0.099,0.078,true
+US,ABBY,0.685,0.051,0.053,0.581,true
+US,BONA,0.914,0.027,0.039,0.848,true
+US,DEJU,0.888,0.007,0.161,0.720,true
+US,JERC,0.516,0.065,0.050,0.402,true
+US,RMNP,0.294,0.076,0.060,0.158,true
+US,TALL,0.781,0.053,0.044,0.684,true
